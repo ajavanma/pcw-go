@@ -4,6 +4,15 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    groups:
+      codeql-actions:
+        applies-to: version-updates
+        patterns:
+          - github/codeql-action/*
+      codeql-actions-security:
+        applies-to: security-updates
+        patterns:
+          - github/codeql-action/*
   - package-ecosystem: gomod
     directory: /
     schedule:
